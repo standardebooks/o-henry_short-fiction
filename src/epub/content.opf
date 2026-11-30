@@ -117,8 +117,8 @@
 		<link href="https://en.wikipedia.org/wiki/C._R._W._Nevinson" refines="#artist" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n86139912.html" refines="#artist" rel="schema:sameAs"/>
 		<meta property="role" refines="#artist" scheme="marc:relators">art</meta>
-		<dc:contributor id="transcriber-1">Joseph E. Lowenstein</dc:contributor>
-		<meta property="file-as" refines="#transcriber-1">Lowenstein, Joseph E.</meta>
+		<dc:contributor id="transcriber-1">Joseph E. Loewenstein</dc:contributor>
+		<meta property="file-as" refines="#transcriber-1">Loewenstein, Joseph E.</meta>
 		<meta property="role" refines="#transcriber-1" scheme="marc:relators">trc</meta>
 		<dc:contributor id="transcriber-2">Charles Franks</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Franks, Charles</meta>
